@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Fixtures//Lantern Room//EN
+X-WR-CALNAME:The Lantern Room
+X-WR-TIMEZONE:America/Chicago
+BEGIN:VEVENT
+UID:jazz-brunch@fixtures.example.com
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=America/Chicago:{{ymd:+1}}T110000
+DTEND;TZID=America/Chicago:{{ymd:+1}}T140000
+RRULE:FREQ=WEEKLY;COUNT=4
+SUMMARY:Sunday Jazz Brunch
+CATEGORIES:Jazz
+DESCRIPTION:Live trio\, bottomless coffee.
+URL:https://fixtures.example.com/events/jazz-brunch
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-market@fixtures.example.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:{{ymd:+12}}
+DTEND;VALUE=DATE:{{ymd:+13}}
+SUMMARY:Holiday Market
+END:VEVENT
+BEGIN:VEVENT
+UID:cancelled@fixtures.example.com
+DTSTAMP:20260101T000000Z
+DTSTART:{{ymd:+5}}T020000Z
+SUMMARY:Cancelled Night
+STATUS:CANCELLED
+END:VEVENT
+END:VCALENDAR

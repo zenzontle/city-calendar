@@ -1,0 +1,16 @@
+{
+  "events": [
+    {
+      "id": "9001",
+      "name": { "text": "Vinyl Swap Meet" },
+      "description": { "text": "Bring records to trade." },
+      "url": "https://www.eventbrite.com/e/vinyl-swap-meet-9001",
+      "start": { "utc": "{{date:+8}}T18:00:00Z", "timezone": "America/Chicago" },
+      "end": { "utc": "{{date:+8}}T22:00:00Z" },
+      "is_free": true,
+      "category": { "name": "Music" },
+      "venue": null
+    }
+  ],
+  "pagination": { "has_more_items": false }
+}

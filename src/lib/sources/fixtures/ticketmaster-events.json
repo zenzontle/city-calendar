@@ -1,0 +1,108 @@
+{
+  "_embedded": {
+    "events": [
+      {
+        "id": "tm-khr-1",
+        "name": "Khruangbin: A LA SALA Tour",
+        "url": "https://www.ticketmaster.com/event/tm-khr-1",
+        "info": "All ages.",
+        "images": [
+          { "url": "https://s1.ticketm.net/dam/a/khr_small.jpg", "width": 205 },
+          { "url": "https://s1.ticketm.net/dam/a/khr_large.jpg", "width": 1024 }
+        ],
+        "dates": {
+          "timezone": "America/Chicago",
+          "start": {
+            "localDate": "{{date:+3}}",
+            "localTime": "20:00:00",
+            "dateTime": "{{date:+4}}T02:00:00Z"
+          }
+        },
+        "classifications": [
+          {
+            "segment": { "name": "Music" },
+            "genre": { "name": "Rock" },
+            "subGenre": { "name": "Psychedelic" }
+          }
+        ],
+        "priceRanges": [{ "min": 45, "max": 120, "currency": "USD" }],
+        "_embedded": {
+          "venues": [
+            {
+              "id": "tmv-moody",
+              "name": "Moody Center",
+              "timezone": "America/Chicago",
+              "address": { "line1": "2001 Robert Dedman Dr" },
+              "city": { "name": "Austin" },
+              "state": { "stateCode": "TX" },
+              "location": { "latitude": "30.2817", "longitude": "-97.7322" }
+            }
+          ],
+          "attractions": [{ "name": "Khruangbin" }]
+        }
+      },
+      {
+        "id": "tm-atx-fc",
+        "name": "Austin FC vs. LA Galaxy",
+        "url": "https://www.ticketmaster.com/event/tm-atx-fc",
+        "dates": {
+          "timezone": "America/Chicago",
+          "start": {
+            "localDate": "{{date:+6}}",
+            "localTime": "19:30:00",
+            "dateTime": "{{date:+7}}T01:30:00Z"
+          }
+        },
+        "classifications": [{ "segment": { "name": "Sports" }, "genre": { "name": "Soccer" } }],
+        "priceRanges": [{ "min": 30, "max": 250, "currency": "USD" }],
+        "_embedded": {
+          "venues": [
+            {
+              "id": "tmv-q2",
+              "name": "Q2 Stadium",
+              "timezone": "America/Chicago",
+              "city": { "name": "Austin" },
+              "state": { "stateCode": "TX" },
+              "location": { "latitude": "30.3877", "longitude": "-97.7195" }
+            }
+          ],
+          "attractions": [{ "name": "Austin FC" }, { "name": "LA Galaxy" }]
+        }
+      },
+      {
+        "id": "tm-ham",
+        "name": "Hamilton",
+        "url": "https://www.ticketmaster.com/event/tm-ham",
+        "dates": {
+          "timezone": "America/Chicago",
+          "start": { "localDate": "{{date:+10}}", "timeTBA": true, "noSpecificTime": true }
+        },
+        "classifications": [
+          {
+            "segment": { "name": "Arts & Theatre" },
+            "genre": { "name": "Theatre" },
+            "subGenre": { "name": "Musical" }
+          }
+        ],
+        "_embedded": {
+          "venues": [
+            {
+              "id": "tmv-bass",
+              "name": "Bass Concert Hall",
+              "timezone": "America/Chicago",
+              "city": { "name": "Austin" },
+              "state": { "stateCode": "TX" },
+              "location": { "latitude": "30.2860", "longitude": "-97.7310" }
+            }
+          ]
+        }
+      },
+      {
+        "id": "tm-tbd",
+        "name": "Date To Be Announced",
+        "dates": { "start": { "dateTBD": true } }
+      }
+    ]
+  },
+  "page": { "size": 200, "totalElements": 4, "totalPages": 1, "number": 0 }
+}

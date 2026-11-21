@@ -1,0 +1,17 @@
+# Dependencies and build output
+node_modules/
+.next/
+out/
+coverage/
+*.tsbuildinfo
+/test-results/
+/playwright-report/
+
+# Generated files
+next-env.d.ts
+pnpm-lock.yaml
+
+# Local data and settings
+/.data/
+.claude/settings.local.json
+CODEOWNERS

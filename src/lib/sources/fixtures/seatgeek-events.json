@@ -1,0 +1,52 @@
+{
+  "events": [
+    {
+      "id": 7001,
+      "title": "Khruangbin",
+      "url": "https://seatgeek.com/khruangbin-tickets/7001",
+      "datetime_utc": "{{date:+4}}T02:00:00",
+      "datetime_local": "{{date:+3}}T20:00:00",
+      "time_tbd": false,
+      "date_tbd": false,
+      "datetime_tbd": false,
+      "type": "concert",
+      "taxonomies": [{ "name": "concert" }],
+      "performers": [
+        {
+          "name": "Khruangbin",
+          "image": "https://seatgeek.com/images/performers/khruangbin.jpg",
+          "genres": [{ "name": "Indie" }, { "name": "Rock" }]
+        }
+      ],
+      "venue": {
+        "id": 123,
+        "name": "Moody Center ATX",
+        "address": "2001 Robert Dedman Dr",
+        "extended_address": "Austin, TX 78712",
+        "timezone": "America/Chicago",
+        "location": { "lat": 30.2818, "lon": -97.7321 }
+      },
+      "stats": { "lowest_price": 52, "highest_price": 310 }
+    },
+    {
+      "id": 7002,
+      "title": "Gabriel Iglesias",
+      "url": "https://seatgeek.com/gabriel-iglesias-tickets/7002",
+      "datetime_utc": "{{date:+5}}T02:00:00",
+      "datetime_local": "{{date:+4}}T20:00:00",
+      "type": "comedy",
+      "taxonomies": [{ "name": "comedy" }],
+      "performers": [{ "name": "Gabriel Iglesias" }],
+      "venue": {
+        "id": 124,
+        "name": "ACL Live at The Moody Theater",
+        "address": "310 W Willie Nelson Blvd",
+        "extended_address": "Austin, TX 78701",
+        "timezone": "America/Chicago",
+        "location": { "lat": 30.2654, "lon": -97.7467 }
+      },
+      "stats": { "lowest_price": 39 }
+    }
+  ],
+  "meta": { "total": 2, "page": 1, "per_page": 100 }
+}

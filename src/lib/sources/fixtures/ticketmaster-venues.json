@@ -1,0 +1,16 @@
+{
+  "_embedded": {
+    "venues": [
+      {
+        "id": "tmv-moody",
+        "name": "Moody Center",
+        "url": "https://www.ticketmaster.com/venue/tmv-moody",
+        "timezone": "America/Chicago",
+        "address": { "line1": "2001 Robert Dedman Dr" },
+        "city": { "name": "Austin" },
+        "state": { "stateCode": "TX" },
+        "location": { "latitude": "30.2817", "longitude": "-97.7322" }
+      }
+    ]
+  }
+}

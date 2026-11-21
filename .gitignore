@@ -1,0 +1,14 @@
+node_modules/
+.next/
+.env.local
+.env
+.env.*
+!.env.example
+coverage/
+.codegraph/
+*.tsbuildinfo
+# Local file store used when no Supabase variables are set.
+/.data/
+/test-results/
+/playwright-report/
+/blob-report/

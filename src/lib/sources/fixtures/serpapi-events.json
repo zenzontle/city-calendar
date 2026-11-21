@@ -1,0 +1,26 @@
+{
+  "events_results": [
+    {
+      "title": "Trail of Lights",
+      "date": { "start_date": "{{md:+2}}", "when": "{{md:+2}}, 6 – 10 PM" },
+      "address": ["Zilker Park, 2100 Barton Springs Rd", "Austin, TX"],
+      "link": "https://example.org/trail-of-lights",
+      "description": "Holiday light trail through the park.",
+      "venue": { "name": "Zilker Park" },
+      "thumbnail": "https://example.org/trail.jpg"
+    },
+    {
+      "title": "Khruangbin - A LA SALA Tour",
+      "date": { "start_date": "{{md:+3}}", "when": "{{md:+3}}, 8 – 11 PM" },
+      "address": ["Moody Center, 2001 Robert Dedman Dr", "Austin, TX"],
+      "link": "https://example.org/khruangbin",
+      "venue": { "name": "Moody Center" }
+    },
+    {
+      "title": "East Austin Studio Tour",
+      "date": { "start_date": "{{md:+12}}", "when": "{{md:+12}} – {{md:+14}}" },
+      "address": ["Various locations", "Austin, TX"],
+      "link": "https://example.org/east-austin-studio-tour"
+    }
+  ]
+}
