@@ -52,7 +52,7 @@ On Vercel the app refuses to run without `APP_PASSWORD`, since it has no other s
 | `pnpm build` | Production build                                                                  |
 | `pnpm e2e`   | Playwright against the production build in fixtures mode (run `pnpm build` first) |
 
-CI runs these through the shared [zenzontle/workflows](https://github.com/zenzontle/workflows) `code-quality.yml`, plus Claude review, Codex approval and auto-merge callers. Shared config (Prettier, `.gitattributes`, `.nvmrc`, `pnpm-workspace.yaml`, `.claude/`) comes from that repository's templates; check for drift with `node ../workflows/scripts/sync.mjs . --check`.
+CI runs these through the shared [zenzontle/workflows](https://github.com/zenzontle/workflows) `code-quality.yml`, plus Claude review and auto-merge callers. Shared config (Prettier, `.gitattributes`, `.nvmrc`, `pnpm-workspace.yaml`, `.claude/`) comes from that repository's templates; check for drift with `node ../workflows/scripts/sync.mjs . --check`.
 
 ### Layout
 
